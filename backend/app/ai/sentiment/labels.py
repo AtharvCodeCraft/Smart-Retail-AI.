@@ -1,0 +1,5 @@
+LABELS = [
+    "Negative",
+    "Neutral",
+    "Positive"
+]

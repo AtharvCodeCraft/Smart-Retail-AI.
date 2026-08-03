@@ -1,0 +1,102 @@
+# ============================
+# Python
+# ============================
+venv/
+backend/venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# ============================
+# Environment Variables
+# ============================
+.env
+*.env
+
+# ============================
+# Dataset (DO NOT UPLOAD)
+# ============================
+backend/data/
+data/
+
+# ============================
+# Training Files (Optional)
+# ============================
+backend/training/
+
+# ============================
+# Uploads (Temporary Files)
+# ============================
+backend/uploads/
+
+# ============================
+# Frontend
+# ============================
+frontend/node_modules/
+node_modules/
+dist/
+build/
+.next/
+
+# ============================
+# React / Vite Cache
+# ============================
+.vite/
+.cache/
+.eslintcache
+
+# ============================
+# IDE
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================
+# OS Files
+# ============================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ============================
+# Logs
+# ============================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================
+# Python Build
+# ============================
+*.egg-info/
+build/
+dist/
+
+# ============================
+# Jupyter
+# ============================
+.ipynb_checkpoints/
+
+# ============================
+# Model Checkpoints (Optional)
+# Uncomment if you don't want to upload trained models
+# ============================
+# backend/models/
+# *.keras
+# *.h5
+# *.pt
+# *.pth
+
+# ============================
+# Docker
+# ============================
+docker-compose.override.yml
